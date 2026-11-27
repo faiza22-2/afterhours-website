@@ -1769,3 +1769,380 @@ button:focus-visible {
     line-height: 0.86;
   }
 }
+
+
+/* =========================================
+   AFTERHOURS — GLOBAL RESPONSIVE SYSTEM
+   Desktop remains unchanged
+========================================= */
+
+/* Prevent unwanted overflow */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  overflow-x: clip;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img,
+video,
+svg {
+  max-width: 100%;
+}
+
+#app,
+main,
+section,
+footer {
+  max-width: 100%;
+}
+
+#app * {
+  min-width: 0;
+}
+
+/* =========================================
+   TABLET — 1024px
+========================================= */
+
+@media (max-width: 1024px) {
+
+  .hero {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .hero-title {
+    max-width: 100%;
+    overflow-wrap: break-word;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .collection-card,
+  .product-card {
+    max-width: 100%;
+  }
+
+  section {
+    max-width: 100%;
+  }
+}
+
+/* =========================================
+   MOBILE — 768px
+========================================= */
+
+@media (max-width: 768px) {
+
+  /* General spacing */
+  section {
+    width: 100%;
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  /* Navigation */
+  .navbar {
+    width: 100%;
+    padding: 18px 6%;
+    gap: 12px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .nav-logo {
+    font-size: 21px;
+  }
+
+  .cart-link {
+    font-size: 10px;
+  }
+
+  /* Hero */
+  .hero {
+    width: 100%;
+    min-height: 100svh;
+    min-height: 100vh;
+    padding: 20px 6%;
+    overflow: hidden;
+  }
+
+  .hero-background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-position: 58% center;
+    background-size: cover;
+    transform: none;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    margin-top: auto;
+    margin-bottom: auto;
+  }
+
+  .hero-title {
+    width: 100%;
+    max-width: 100%;
+    font-size: clamp(60px, 15vw, 115px);
+    line-height: 0.9;
+    letter-spacing: -0.065em;
+    overflow-wrap: break-word;
+  }
+
+  .hero-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .hero-index {
+    position: relative;
+    z-index: 2;
+  }
+
+  /* Brand statement */
+  .statement,
+  .brand-statement {
+    width: 100%;
+  }
+
+  .statement h1,
+  .statement h2,
+  .brand-statement h1,
+  .brand-statement h2 {
+    max-width: 100%;
+    font-size: clamp(30px, 8vw, 60px);
+    line-height: 1.05;
+    overflow-wrap: break-word;
+  }
+
+  .statement-image {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Collection */
+  .collection-grid,
+  .collection-cards,
+  .collection-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    gap: 24px;
+  }
+
+  .collection-card,
+  .card-one,
+  .card-two,
+  .card-three,
+  .card-four {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .collection-image {
+    width: 100%;
+    max-width: 100%;
+    background-size: cover;
+  }
+
+  /* Lookbook */
+  .lookbook-grid,
+  .lookbook-gallery,
+  .lookbook-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    gap: 20px;
+  }
+
+  .lookbook,
+  .lookbook-item,
+  .lookbook-image {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* Brand story */
+  .brand-story {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .brand-story-content {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .brand-story img,
+  .brand-story-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  /* Products / shop */
+  .products-grid,
+  .product-grid,
+  .shop-grid,
+  .featured-products {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    gap: 16px;
+  }
+
+  .product-card {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .product-card img,
+  .product-image {
+    width: 100%;
+    max-width: 100%;
+    object-fit: cover;
+  }
+
+  /* Footer */
+  .footer-top {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+  }
+
+  .footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 100%;
+  }
+
+  /* Buttons and text */
+  button,
+  .button,
+  .explore-button {
+    max-width: 100%;
+  }
+
+  h1,
+  h2,
+  h3,
+  p {
+    overflow-wrap: break-word;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE — 480px
+========================================= */
+
+@media (max-width: 480px) {
+
+  section {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .hero {
+    padding: 18px 5%;
+  }
+
+  .hero-title {
+    font-size: clamp(54px, 16vw, 82px);
+    line-height: 0.88;
+    letter-spacing: -0.06em;
+  }
+
+  .hero-label {
+    font-size: 8px;
+  }
+
+  .hero-tagline {
+    font-size: 11px;
+  }
+
+  .nav-logo {
+    font-size: 19px;
+  }
+
+  .statement h1,
+  .statement h2,
+  .brand-statement h1,
+  .brand-statement h2 {
+    font-size: clamp(28px, 8vw, 42px);
+  }
+
+  .products-grid,
+  .product-grid,
+  .shop-grid,
+  .featured-products {
+    grid-template-columns: 1fr;
+  }
+
+  .collection-grid,
+  .collection-cards,
+  .collection-layout,
+  .lookbook-grid,
+  .lookbook-gallery,
+  .lookbook-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
