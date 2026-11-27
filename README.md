@@ -96,7 +96,7 @@ npm run dev
 
 ## LIVE PREVIEW
 
-Coming soon — the deployed website link will be added here.
+https://afterhours-website-gules.vercel.app/
 
 ## DEVELOPER
 
